@@ -12566,7 +12566,7 @@
       "last": "de Vries",
       "orcid": "0000-0002-9842-4068",
       "thanks": [],
-      "to": ""
+      "to": "2026-11-29"
     },
     {
       "authname": "K. D. de Vries",
@@ -12574,6 +12574,36 @@
       "email": "krijn.de@icecube.wisc.edu",
       "first": "Krijn",
       "from": "2022-05-10",
+      "instnames": [
+        "brusselsvrije"
+      ],
+      "keycloak_username": "devries",
+      "last": "de Vries",
+      "orcid": "0000-0002-9842-4068",
+      "thanks": [],
+      "to": "2026-11-29"
+    },
+    {
+      "authname": "K. D. de Vries",
+      "collab": "icecube",
+      "email": "krijn.de.vries@vub.be",
+      "first": "Krijn",
+      "from": "2026-11-30",
+      "instnames": [
+        "brusselsvrije"
+      ],
+      "keycloak_username": "devries",
+      "last": "de Vries",
+      "orcid": "0000-0002-9842-4068",
+      "thanks": [],
+      "to": ""
+    },
+    {
+      "authname": "K. D. de Vries",
+      "collab": "icecube-gen2",
+      "email": "krijn.de.vries@vub.be",
+      "first": "Krijn",
+      "from": "2026-11-30",
       "instnames": [
         "brusselsvrije"
       ],
