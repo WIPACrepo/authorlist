@@ -41467,7 +41467,7 @@
       "last": "Noell",
       "orcid": "",
       "thanks": [],
-      "to": ""
+      "to": "2026-12-08"
     },
     {
       "authname": "A. Noell",
@@ -41481,6 +41481,36 @@
       "keycloak_username": "anoell",
       "last": "Noell",
       "orcid": "",
+      "thanks": [],
+      "to": "2026-12-08"
+    },
+    {
+      "authname": "A. Noell",
+      "collab": "icecube",
+      "email": "andreas.noell@icecube.wisc.edu",
+      "first": "Andreas",
+      "from": "2026-12-09",
+      "instnames": [
+        "aachen"
+      ],
+      "keycloak_username": "anoell",
+      "last": "N\u00f6ll",
+      "orcid": "0009-0005-3349-1269",
+      "thanks": [],
+      "to": ""
+    },
+    {
+      "authname": "A. Noell",
+      "collab": "icecube-gen2",
+      "email": "andreas.noell@icecube.wisc.edu",
+      "first": "Andreas",
+      "from": "2026-12-09",
+      "instnames": [
+        "aachen"
+      ],
+      "keycloak_username": "anoell",
+      "last": "N\u00f6ll",
+      "orcid": "0009-0005-3349-1269",
       "thanks": [],
       "to": ""
     },
