@@ -32249,7 +32249,7 @@
       "last": "Krupczak",
       "orcid": "",
       "thanks": [],
-      "to": ""
+      "to": "2026-12-09"
     },
     {
       "authname": "E. Krupczak",
@@ -32257,6 +32257,36 @@
       "email": "emmett.krupczak@icecube.wisc.edu",
       "first": "Emmett",
       "from": "2022-02-10",
+      "instnames": [
+        "michigan"
+      ],
+      "keycloak_username": "ekrupczak",
+      "last": "Krupczak",
+      "orcid": "",
+      "thanks": [],
+      "to": "2026-12-09"
+    },
+    {
+      "authname": "E. Krupczak",
+      "collab": "icecube",
+      "email": "emmettk@msu.edu",
+      "first": "Emmett",
+      "from": "2026-12-10",
+      "instnames": [
+        "michigan"
+      ],
+      "keycloak_username": "ekrupczak",
+      "last": "Krupczak",
+      "orcid": "",
+      "thanks": [],
+      "to": ""
+    },
+    {
+      "authname": "E. Krupczak",
+      "collab": "icecube-gen2",
+      "email": "emmettk@msu.edu",
+      "first": "Emmett",
+      "from": "2026-12-10",
       "instnames": [
         "michigan"
       ],
