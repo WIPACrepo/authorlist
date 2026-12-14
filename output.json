@@ -1783,6 +1783,36 @@
       "to": "2018-08-31"
     },
     {
+      "authname": "A. Alshammary",
+      "collab": "icecube",
+      "email": "ahoodj@udel.edu",
+      "first": "Ahood",
+      "from": "2026-12-14",
+      "instnames": [
+        "bartol"
+      ],
+      "keycloak_username": "ahoodj",
+      "last": "Alshammary",
+      "orcid": "",
+      "thanks": [],
+      "to": ""
+    },
+    {
+      "authname": "A. Alshammary",
+      "collab": "icecube-gen2",
+      "email": "ahoodj@udel.edu",
+      "first": "Ahood",
+      "from": "2026-12-14",
+      "instnames": [
+        "bartol"
+      ],
+      "keycloak_username": "ahoodj",
+      "last": "Alshammary",
+      "orcid": "",
+      "thanks": [],
+      "to": ""
+    },
+    {
       "authname": "D. Altmann",
       "collab": "icecube",
       "email": "daltmann@icecube.wisc.edu",
