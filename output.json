@@ -13611,7 +13611,7 @@
       "last": "Dueser",
       "orcid": "",
       "thanks": [],
-      "to": ""
+      "to": "2026-12-16"
     },
     {
       "authname": "L. Dueser",
@@ -13626,7 +13626,7 @@
       "last": "Dueser",
       "orcid": "",
       "thanks": [],
-      "to": ""
+      "to": "2026-12-16"
     },
     {
       "authname": "H. Dujmovic",
@@ -13927,6 +13927,36 @@
       "keycloak_username": "ddurnford",
       "last": "Durnford",
       "orcid": "0000-0002-6608-7650",
+      "thanks": [],
+      "to": ""
+    },
+    {
+      "authname": "L. D\u00fcser",
+      "collab": "icecube",
+      "email": "lasse.dueser@rwth-aachen.de",
+      "first": "Lasse",
+      "from": "2026-12-17",
+      "instnames": [
+        "aachen"
+      ],
+      "keycloak_username": "ldueser",
+      "last": "D\u00fcser",
+      "orcid": "",
+      "thanks": [],
+      "to": ""
+    },
+    {
+      "authname": "L. D\u00fcser",
+      "collab": "icecube-gen2",
+      "email": "lasse.dueser@rwth-aachen.de",
+      "first": "Lasse",
+      "from": "2026-12-17",
+      "instnames": [
+        "aachen"
+      ],
+      "keycloak_username": "ldueser",
+      "last": "D\u00fcser",
+      "orcid": "",
       "thanks": [],
       "to": ""
     },
@@ -34792,6 +34822,21 @@
     },
     {
       "authname": "L. Liland",
+      "collab": "icecube",
+      "email": "lukas.liland@tu-dortmund.de",
+      "first": "Lukas",
+      "from": "2026-12-17",
+      "instnames": [
+        "dortmund"
+      ],
+      "keycloak_username": "lliland",
+      "last": "Liland",
+      "orcid": "",
+      "thanks": [],
+      "to": ""
+    },
+    {
+      "authname": "L. Liland",
       "collab": "icecube-gen2",
       "email": "lukas.liland@tu-dortmund.de",
       "first": "Lukas",
@@ -35670,7 +35715,7 @@
       "last": "Liland",
       "orcid": "",
       "thanks": [],
-      "to": ""
+      "to": "2026-12-16"
     },
     {
       "authname": "J. Lundberg",
